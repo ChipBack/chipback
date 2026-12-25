@@ -1,0 +1,48 @@
+{
+  "name": "chipback-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.24.0",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node scripts/build-splash.ts && next dev",
+    "build": "node scripts/build-splash.ts && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:browser": "node --env-file=.env.local scripts/browser-check.ts",
+    "test:groups": "node --env-file=.env.local scripts/groups-check.ts",
+    "test:names": "node --env-file=.env.local scripts/names-check.ts",
+    "test:sign-in": "node --env-file=.env.local scripts/sign-in-check.ts",
+    "test:closing": "node --env-file=.env.local scripts/closing-check.ts",
+    "test:alerts": "node --env-file=.env.local scripts/alerts-check.ts",
+    "test:stuck": "node --env-file=.env.local scripts/stuck-check.ts",
+    "generate:contract": "node --env-file=.env.local scripts/generate-contract.ts"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "smart-account-kit": "^0.11.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "playwright-core": "^1.66.1",
+    "rolldown": "^1.5.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

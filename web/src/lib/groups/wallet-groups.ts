@@ -1,0 +1,43 @@
+import { getJson, isCurrent } from "../backend";
+import { config } from "../config";
+
+const TIMEOUT_MS = 10_000;
+
+/** What the backend knows about a wallet's groups. */
+export interface WalletGroups {
+  ids: number[];
+  /**
+   * "behind" means that the backend is up but has not read the latest changes,
+   * so groups can be missing.
+   */
+  state: "current" | "behind" | "unavailable";
+}
+
+/** Never throws: people can still open groups when the backend is down. */
+export async function fetchWalletGroups(
+  address: string,
+  backendUrl: string = config.backendUrl,
+): Promise<WalletGroups> {
+  try {
+    const [groups, status] = await Promise.all([
+      getJson(`/wallets/${address}/groups`, TIMEOUT_MS, backendUrl),
+      getJson("/status", TIMEOUT_MS, backendUrl),
+    ]);
+    return {
+      ids: readGroupIds(groups),
+      state: isCurrent(status) ? "current" : "behind",
+    };
+  } catch {
+    return { ids: [], state: "unavailable" };
+  }
+}
+
+/** Someone who is an officer and a member has two rows for one group. */
+function readGroupIds(rows: unknown): number[] {
+  if (!Array.isArray(rows)) throw new Error("The list of groups is not a list");
+  const ids = rows.map((row: { groupId?: unknown } | null) => {
+    if (!Number.isInteger(row?.groupId)) throw new Error("A group has no ID");
+    return row!.groupId as number;
+  });
+  return [...new Set(ids)];
+}
