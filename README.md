@@ -3,6 +3,7 @@
 **Group money that no treasurer can run off with.** One member can save everyone's money.
 
 - Live app: [chipback.vercel.app](https://chipback.vercel.app) (testnet, free test money)
+- Demo video, 99 seconds: [YouTube](https://youtu.be/wZlsbRC1CcE)
 - Contract: [`CAEGFIRF…VFZMX`](https://stellar.expert/explorer/testnet/contract/CAEGFIRFOOPXOEFP5E5WOBNH33TCVQEI2C5BJ5YFSISTJDBGOJJVFZMX) on the Stellar testnet
 - A finished collection: [number 27](https://chipback.vercel.app/collections/27), where one member chipped back and everyone was refunded
 
