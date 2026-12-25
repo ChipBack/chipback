@@ -1,12 +1,12 @@
-# tallypot-contracts
+# ChipBack contract
 
-The Soroban contract behind [ChipBack](https://github.com/ChipBack): all-or-nothing
+The Soroban contract behind [ChipBack](../README.md): all-or-nothing
 group collections on Stellar, where members can leave before their money is spent.
 
 > In development. Deployed on testnet only, not audited.
 
 The rules are in
-[ALGORITHM.md](https://github.com/ChipBack/tallypot-docs/blob/main/ALGORITHM.md).
+[ALGORITHM.md](../docs/ALGORITHM.md).
 
 ## Waiting period and chip back
 

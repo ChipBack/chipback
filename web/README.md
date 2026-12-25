@@ -1,14 +1,14 @@
 # ChipBack web
 
-The web app for [ChipBack](https://github.com/ChipBack). Group collections on
+The web app for [ChipBack](../README.md). Group collections on
 Stellar.
 
 > In development. Testnet only, with test money.
 
 Screens and plan:
-[ARCHITECTURE.md](https://github.com/ChipBack/tallypot-docs/blob/main/ARCHITECTURE.md).
+[ARCHITECTURE.md](../docs/ARCHITECTURE.md).
 Contract:
-[tallypot-contracts](https://github.com/ChipBack/tallypot-contracts).
+[contracts](../contracts).
 
 ## Run it locally
 
@@ -21,7 +21,7 @@ pnpm dev
 ```
 
 Open http://localhost:3000. Signing up and paying also need the relay from
-[tallypot-backend](https://github.com/ChipBack/tallypot-backend), which pays the
+[backend](../backend), which pays the
 network fees. Run it on port 3001, or put its address in `NEXT_PUBLIC_RELAY_URL`
 with `/relay` at the end. `NEXT_PUBLIC_BACKEND_URL` is the same address without
 `/relay`. It can stay blank, but then nobody can turn on alerts or see history and names.

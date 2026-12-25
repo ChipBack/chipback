@@ -37,7 +37,7 @@ We bring it to everyday group collections.
 
 | Part | Status |
 |---|---|
-| Contract | On testnet, 89 tests, not audited. The [newest version](https://stellar.expert/explorer/testnet/contract/CAEGFIRFOOPXOEFP5E5WOBNH33TCVQEI2C5BJ5YFSISTJDBGOJJVFZMX) closes a collection when chip backs take it below its target. There, one member chipped back and [the others were refunded within a minute](https://github.com/ChipBack/tallypot-contracts#testnet-deployment). The live app uses it |
+| Contract | On testnet, 89 tests, not audited. The [newest version](https://stellar.expert/explorer/testnet/contract/CAEGFIRFOOPXOEFP5E5WOBNH33TCVQEI2C5BJ5YFSISTJDBGOJJVFZMX) closes a collection when chip backs take it below its target. There, one member chipped back and [the others were refunded within a minute](../contracts/README.md#testnet-deployment). The live app uses it |
 | Web app | Live at [chipback.vercel.app](https://chipback.vercel.app). Signing up with a passkey and [paying with no network fee](https://stellar.expert/explorer/testnet/tx/ebfcce447cdb262fc4834b61967385d8b15dfe528e265244f27dec3c033c234d) work there, on iPhone and Android too. The collection page, payouts, refunds, chip back and sending money out are also live, [tested on testnet](https://github.com/ChipBack/tallypot-web/pull/7) in Chrome and [on real phones](ARCHITECTURE.md#5-web-screens). The group screens are live too, and a group was [created on the live site](https://stellar.expert/explorer/testnet/tx/ffe7725fdcc8577acf38b0bd3be64056ee89d35b2a035fa16684342357104738). People join with an invite link and type their name, and an officer adds them, [tested on testnet](https://github.com/ChipBack/tallypot-web/pull/22) |
 | Backend | The fee relay and the indexer are [online](https://chipback-backend.onrender.com/status), with history and payouts. Payout alerts are live. On 24 December [an approved payout](https://stellar.expert/explorer/testnet/tx/1da56fb1885f1eb1d4f0b3db3ac67a4fb6635b7456525145c693bfd6e2fd6d88) sent them to our own iPhones, Android phones and computer. When a target is missed, it [sends the refunds by itself](https://stellar.expert/explorer/testnet/tx/80ace3a8bff85509dbf71410e9837895bcd9461ba98678654ae8ac44b5b184e4). |
 
@@ -57,7 +57,6 @@ Update these documents with every finished build.
 - Move the backend to a host that keeps it awake
 - Does anyone belong to a group that collects money and would try it? We want 10 or
   more real people
-- Confirm one repository for the submission, and pick a license
 
 ## License
 

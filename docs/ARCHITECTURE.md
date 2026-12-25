@@ -173,7 +173,7 @@ Known limits of version 1:
 - After a chip back, officers can still ask for what is left while the others still add up
   to the target. Below the target, our [contract](https://stellar.expert/explorer/testnet/contract/CAEGFIRFOOPXOEFP5E5WOBNH33TCVQEI2C5BJ5YFSISTJDBGOJJVFZMX)
   closes the collection and everyone gets their share back
-  ([tested on testnet](https://github.com/ChipBack/tallypot-contracts#testnet-deployment)).
+  ([tested on testnet](../contracts/README.md#testnet-deployment)).
   The live app has used it since 24 December. Groups made before that are on the first
   contract, and the app does not show them.
 - The record of a stuck **Send money** is on one device. Another device with the same wallet does
@@ -222,11 +222,12 @@ alerts: they are what makes this different.
 
 Taken from the hackathon's Details page.
 
-- [ ] A public repository with the **full source code** and a clear README: what
-      it does, who it is for, how to run it. **Plan:** put all code in one
-      repository before submitting (team to confirm).
-- [ ] An open-source license (team to choose)
-- [ ] "How to run" with setup steps, environment variables (no secrets) and one
+- [x] A public repository with the **full source code** and a clear README: what
+      it does, who it is for, how to run it:
+      [chipback](https://github.com/ChipBack/chipback). It holds a copy of the four
+      repositories, so bring later changes over before submitting
+- [x] An open-source license: MIT
+- [x] "How to run" with setup steps, environment variables (no secrets) and one
       start command, or a live link
 - [x] Contract IDs or transaction hashes on Stellar
 - [ ] Anything unfinished or mocked is labelled

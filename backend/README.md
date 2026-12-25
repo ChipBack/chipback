@@ -1,6 +1,6 @@
 # ChipBack backend
 
-The backend for [ChipBack](https://github.com/ChipBack): all-or-nothing group
+The backend for [ChipBack](../README.md): all-or-nothing group
 collections on Stellar. It pays members' network fees, serves history, alerts
 members' phones when a payout is approved, and sends refunds when a collection misses
 its target or closes. It never holds members' money or keys.
@@ -8,9 +8,9 @@ its target or closes. It never holds members' money or keys.
 > In development. Testnet only, with test money.
 
 Plan:
-[ARCHITECTURE.md](https://github.com/ChipBack/tallypot-docs/blob/main/ARCHITECTURE.md).
+[ARCHITECTURE.md](../docs/ARCHITECTURE.md).
 Contract:
-[tallypot-contracts](https://github.com/ChipBack/tallypot-contracts).
+[contracts](../contracts).
 
 ## Run it locally
 
