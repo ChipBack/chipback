@@ -1,0 +1,23 @@
+# Settings for hosting on Render: in the dashboard, choose New > Blueprint.
+services:
+  - type: web
+    name: chipback-backend
+    runtime: node
+    plan: free
+    buildCommand: corepack pnpm install --frozen-lockfile && corepack pnpm build
+    startCommand: node dist/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: WEB_ORIGIN
+        value: https://chipback.vercel.app
+      - key: CONTRACT_ID
+        value: CAEGFIRFOOPXOEFP5E5WOBNH33TCVQEI2C5BJ5YFSISTJDBGOJJVFZMX
+      - key: TRUSTED_PROXIES
+        value: "1"
+      # Render asks for these. Never write them here.
+      - key: RELAYER_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
